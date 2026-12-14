@@ -1,0 +1,8 @@
+Message ID,Message,Status,Path,Date and Time,Priority,Delivery Type
+1,Help! We need medical assistance.,DELIVERED,A B C D,10-12-2026 21:12:38,NORMAL,UNICAST
+2,SOS! Urgent rescue required.,DELIVERED,A B C D,10-12-2026 21:14:19,SOS,UNICAST
+3, Emergency alert! Everyone move to safety.,BROADCAST_SENT,A B D,10-12-2026 21:16:10,SOS,BROADCAST
+5,Normal communication test,DELIVERED,A B C D,10-12-2026 21:19:37,NORMAL,UNICAST
+6,Testing automatic relay failover,DELIVERED,A C D,10-12-2026 21:20:44,SOS,UNICAST
+7,Testing direct communication,DELIVERED,A D,10-12-2026 21:21:31,SOS,UNICAST
+8,	Help! We need medical assistance.,DELIVERED,A B C D,14-12-2026 09:54:56,NORMAL,UNICAST
