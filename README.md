@@ -36,11 +36,6 @@ Run the four device scripts in separate terminals, then launch the dashboard:
 streamlit run dashboard/app.py
 ```
 
-### 👩‍💻 Developed By
-
-- M Nandini
-- Manaswi Muthappa K
-- Piyush Peethambara K
 
 **Department of Computer Science and Engineering**
 
